@@ -374,7 +374,7 @@
     "size": "15.7 × 22.5 cm",
     "sizeHo": 1,
     "price": 30000,
-    "status": "available",
+    "status": "sold",
     "framed": null,
     "images": [
       "works/w-hs-07/main.jpg"
@@ -384,7 +384,7 @@
       "추상"
     ],
     "custody": "none",
-    "provenance": [],
+    "provenance": [{ "date": "2026-12-01", "price": 30000, "type": "primary" }],
     "listedAt": "2026-09-27"
   },
   {
