@@ -384,7 +384,13 @@
       "추상"
     ],
     "custody": "none",
-    "provenance": [{ "date": "2026-12-01", "price": 30000, "type": "primary" }],
+    "provenance": [
+      {
+        "date": "2026-12-01",
+        "price": 30000,
+        "type": "primary"
+      }
+    ],
     "listedAt": "2026-09-27"
   },
   {
@@ -2346,5 +2352,120 @@
       "currency": "USD",
       "amount": 600
     }
+  },
+  {
+    "id": "w-phk-01",
+    "no": "G751-0098",
+    "artistId": "park-hyekyung",
+    "title": "포도나무의 비밀이야기 15",
+    "year": 2025,
+    "medium": "캔버스에 혼합재료",
+    "size": "72.7 × 60.6 cm",
+    "sizeHo": 20,
+    "price": 2000000,
+    "status": "available",
+    "framed": false,
+    "images": [
+      "works/w-phk-01/main.jpg"
+    ],
+    "tags": [
+      "회화",
+      "구상"
+    ],
+    "custody": "none",
+    "provenance": [],
+    "listedAt": "2026-12-06"
+  },
+  {
+    "id": "w-phk-02",
+    "no": "G751-0099",
+    "artistId": "park-hyekyung",
+    "title": "포도나무의 비밀이야기 20",
+    "year": 2025,
+    "medium": "캔버스에 혼합재료",
+    "size": "60.6 × 72.7 cm",
+    "sizeHo": 20,
+    "price": 2000000,
+    "status": "available",
+    "framed": false,
+    "images": [
+      "works/w-phk-02/main.jpg"
+    ],
+    "tags": [
+      "회화",
+      "구상"
+    ],
+    "custody": "none",
+    "provenance": [],
+    "listedAt": "2026-12-06"
+  },
+  {
+    "id": "w-phk-03",
+    "no": "G751-0100",
+    "artistId": "park-hyekyung",
+    "title": "포도나무의 비밀이야기 9",
+    "year": 2011,
+    "medium": "캔버스에 아크릴",
+    "size": "72.7 × 60.6 cm",
+    "sizeHo": 20,
+    "price": 2000000,
+    "status": "available",
+    "framed": false,
+    "images": [
+      "works/w-phk-03/main.jpg"
+    ],
+    "tags": [
+      "회화",
+      "구상"
+    ],
+    "custody": "none",
+    "provenance": [],
+    "listedAt": "2026-12-06"
+  },
+  {
+    "id": "w-phk-04",
+    "no": "G751-0101",
+    "artistId": "park-hyekyung",
+    "title": "포도나무의 비밀이야기 10",
+    "year": 2021,
+    "medium": "캔버스에 혼합재료",
+    "size": "53.0 × 45.5 cm",
+    "sizeHo": 10,
+    "price": 1000000,
+    "status": "available",
+    "framed": false,
+    "images": [
+      "works/w-phk-04/main.jpg"
+    ],
+    "tags": [
+      "회화",
+      "구상"
+    ],
+    "custody": "none",
+    "provenance": [],
+    "listedAt": "2026-12-06"
+  },
+  {
+    "id": "w-phk-05",
+    "no": "G751-0102",
+    "artistId": "park-hyekyung",
+    "title": "포도나무의 비밀이야기 11",
+    "year": 2021,
+    "medium": "캔버스에 혼합재료",
+    "size": "53.0 × 45.5 cm",
+    "sizeHo": 10,
+    "price": 1000000,
+    "status": "available",
+    "framed": false,
+    "images": [
+      "works/w-phk-05/main.jpg"
+    ],
+    "tags": [
+      "회화",
+      "구상"
+    ],
+    "custody": "none",
+    "provenance": [],
+    "listedAt": "2026-12-06"
   }
 ]
