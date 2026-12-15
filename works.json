@@ -1165,7 +1165,7 @@
     "id": "w-isy-01",
     "no": "G751-0051",
     "artistId": "in-soyeon",
-    "title": "야자수",
+    "title": "palm tree",
     "year": 2026,
     "medium": "아르쉬지에 수채, 나무 패널",
     "size": "36 × 51 cm",
@@ -1174,8 +1174,7 @@
     "status": "available",
     "framed": false,
     "images": [
-      "works/w-isy-01/main.jpg",
-      "works/w-isy-01/view.jpg"
+      "works/w-isy-01/main.jpg"
     ],
     "tags": [
       "회화",
@@ -1189,7 +1188,7 @@
     "id": "w-isy-02",
     "no": "G751-0052",
     "artistId": "in-soyeon",
-    "title": "세 그루의 야자수",
+    "title": "palm trees",
     "year": 2026,
     "medium": "아르쉬지에 수채, 나무 패널",
     "size": "36 × 51 cm",
@@ -1198,36 +1197,11 @@
     "status": "available",
     "framed": false,
     "images": [
-      "works/w-isy-02/main.jpg",
-      "works/w-isy-02/view.jpg"
+      "works/w-isy-02/main.jpg"
     ],
     "tags": [
       "회화",
       "풍경"
-    ],
-    "custody": "none",
-    "provenance": [],
-    "listedAt": "2026-10-22"
-  },
-  {
-    "id": "w-isy-03",
-    "no": "G751-0053",
-    "artistId": "in-soyeon",
-    "title": "Green Blue",
-    "year": 2026,
-    "medium": "아르쉬지에 수채, 나무 패널",
-    "size": "36 × 51 cm",
-    "sizeHo": 10,
-    "price": 300000,
-    "status": "available",
-    "framed": false,
-    "images": [
-      "works/w-isy-03/main.jpg",
-      "works/w-isy-03/view.jpg"
-    ],
-    "tags": [
-      "회화",
-      "추상"
     ],
     "custody": "none",
     "provenance": [],
@@ -1246,8 +1220,7 @@
     "status": "available",
     "framed": false,
     "images": [
-      "works/w-isy-04/main.jpg",
-      "works/w-isy-04/view.jpg"
+      "works/w-isy-04/main.jpg"
     ],
     "tags": [
       "회화",
@@ -2467,5 +2440,137 @@
     "custody": "none",
     "provenance": [],
     "listedAt": "2026-12-06"
+  },
+  {
+    "id": "w-zy-01",
+    "no": "G751-0103",
+    "artistId": "yuan-jung",
+    "title": "In Space (們，在空間中)",
+    "year": 2015,
+    "medium": "혼합재료",
+    "size": "83.5 × 45.5 cm",
+    "price": 2090000,
+    "priceForeign": {
+      "currency": "TWD",
+      "amount": 51000
+    },
+    "status": "available",
+    "framed": false,
+    "images": [
+      "works/w-zy-01/main.jpg",
+      "works/w-zy-01/detail.jpg"
+    ],
+    "tags": [
+      "회화",
+      "추상"
+    ],
+    "custody": "none",
+    "provenance": [],
+    "listedAt": "2026-12-15"
+  },
+  {
+    "id": "w-zy-02",
+    "no": "G751-0104",
+    "artistId": "yuan-jung",
+    "title": "SQUARE (方)",
+    "year": 2021,
+    "medium": "수제 종이, 실, 혼합재료",
+    "size": "52 × 45.5 × 7 cm",
+    "price": 1480000,
+    "priceForeign": {
+      "currency": "TWD",
+      "amount": 36000
+    },
+    "status": "available",
+    "framed": true,
+    "images": [
+      "works/w-zy-02/main.jpg"
+    ],
+    "tags": [
+      "회화",
+      "추상"
+    ],
+    "custody": "none",
+    "provenance": [],
+    "listedAt": "2026-12-15",
+    "frameNote": "원목 액자 포함 · 52 × 45.5 × 7 cm"
+  },
+  {
+    "id": "w-zy-03",
+    "no": "G751-0105",
+    "artistId": "yuan-jung",
+    "title": "Posture 3-1 (姿態 3-1)",
+    "year": 2022,
+    "medium": "수제 종이, 혼합재료",
+    "size": "71 × 20 cm",
+    "price": 860000,
+    "priceForeign": {
+      "currency": "TWD",
+      "amount": 21000
+    },
+    "status": "available",
+    "framed": false,
+    "images": [
+      "works/w-zy-03/main.jpg"
+    ],
+    "tags": [
+      "회화",
+      "추상"
+    ],
+    "custody": "none",
+    "provenance": [],
+    "listedAt": "2026-12-15"
+  },
+  {
+    "id": "w-zy-04",
+    "no": "G751-0106",
+    "artistId": "yuan-jung",
+    "title": "Posture 3-2 (姿態 3-2)",
+    "year": 2022,
+    "medium": "수제 종이, 자수, 혼합재료",
+    "size": "18 × 24 cm",
+    "price": 860000,
+    "priceForeign": {
+      "currency": "TWD",
+      "amount": 21000
+    },
+    "status": "available",
+    "framed": false,
+    "images": [
+      "works/w-zy-04/main.jpg"
+    ],
+    "tags": [
+      "회화",
+      "추상"
+    ],
+    "custody": "none",
+    "provenance": [],
+    "listedAt": "2026-12-15"
+  },
+  {
+    "id": "w-zy-05",
+    "no": "G751-0107",
+    "artistId": "yuan-jung",
+    "title": "Bond (羈絆)",
+    "year": 2022,
+    "medium": "종이 섬유, 실, 혼합재료",
+    "size": "30 × 30 cm",
+    "price": 620000,
+    "priceForeign": {
+      "currency": "TWD",
+      "amount": 15000
+    },
+    "status": "available",
+    "framed": false,
+    "images": [
+      "works/w-zy-05/main.jpg"
+    ],
+    "tags": [
+      "회화",
+      "추상"
+    ],
+    "custody": "none",
+    "provenance": [],
+    "listedAt": "2026-12-15"
   }
 ]
