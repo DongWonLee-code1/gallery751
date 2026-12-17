@@ -2572,5 +2572,49 @@
     "custody": "none",
     "provenance": [],
     "listedAt": "2026-12-15"
+  },
+  {
+    "id": "w-isy-05",
+    "no": "G751-0108",
+    "artistId": "in-soyeon",
+    "title": "palm tree in the light",
+    "year": 2026,
+    "medium": "아르쉬지에 수채",
+    "size": "34 × 40 cm",
+    "price": 300000,
+    "status": "available",
+    "framed": true,
+    "images": [
+      "works/w-isy-05/main.jpg"
+    ],
+    "tags": [
+      "회화",
+      "구상"
+    ],
+    "custody": "none",
+    "provenance": [],
+    "listedAt": "2026-12-17"
+  },
+  {
+    "id": "w-isy-06",
+    "no": "G751-0109",
+    "artistId": "in-soyeon",
+    "title": "memory of colors",
+    "year": 2026,
+    "medium": "아르쉬지에 수채",
+    "size": "30 × 34 cm",
+    "price": 300000,
+    "status": "available",
+    "framed": true,
+    "images": [
+      "works/w-isy-06/main.jpg"
+    ],
+    "tags": [
+      "회화",
+      "추상"
+    ],
+    "custody": "none",
+    "provenance": [],
+    "listedAt": "2026-12-17"
   }
 ]
