@@ -168,6 +168,9 @@ function doPost(e) {
       case 'storage_notify':
         addRow(ss, 'other', Object.assign({ '접수일시': at, '상태': '신규', '종류': '수장고 알림', '연락처': t(d.contact) }, tail));
         break;
+      case 'pet_notify':
+        addRow(ss, 'other', Object.assign({ '접수일시': at, '상태': '신규', '종류': 'pet751 알림', '연락처': t(d.contact), '역할': [t(d.dogSize), t(d.senior)].filter(String).join(' · ') }, tail));
+        break;
       default:
         return reply({ ok: false, error: 'unknown type' });
     }

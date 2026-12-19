@@ -7,6 +7,7 @@
  *   artist          작가 작품 등록 신청
  *   community       커뮤니티 참여 신청
  *   exhibition      오프라인 전시 참가 의향
+ *   pet_notify      pet751(강아지 케어 브랜드) 출시 알림 신청 — /pet751 페이지
  *
  * 알림 메일
  *   작가 쪽 제출(artist · exhibition · community) → submissions@gallery751.com
@@ -54,6 +55,12 @@ const SPECS = {
     required: ['contact'],
     fields: { contact: 120 },
     subject: (r) => `[수장고 알림] ${r.contact}`,
+  },
+  pet_notify: {
+    to: 'inquiries',
+    required: ['contact'],
+    fields: { contact: 120, dogSize: 20, senior: 20 },
+    subject: (r) => `[pet751 알림] ${r.contact}${r.dogSize ? ' · ' + r.dogSize : ''}${r.senior ? ' · ' + r.senior : ''}`,
   },
   artist: {
     to: 'submissions',
