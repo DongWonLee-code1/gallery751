@@ -59,8 +59,16 @@ const SPECS = {
   pet_notify: {
     to: 'inquiries',
     required: ['contact'],
-    fields: { contact: 120, dogSize: 20, senior: 20, lang: 10 },
-    subject: (r) => `[pet751 알림] ${r.contact}${r.dogSize ? ' · ' + r.dogSize : ''}${r.senior ? ' · ' + r.senior : ''}`,
+    fields: {
+      contact: 120, dogSize: 20, senior: 20, lang: 10,
+      /* 관심 제품(쉼표로 이어 보냄) — 제품별 신청 수를 셀 때 씁니다. 메일 제목에도 넣어 메일함 검색으로도 셀 수 있게 합니다 */
+      interest: 200,
+      /* 선택 문항 — 고민(쉼표), 결제하는 분 나이대, 첫 제품 2주분 희망 가격, '대신 보내기' 선택지 관심 */
+      concern: 200, payerAge: 20, price: 30, gift: 20,
+      /* 필수 동의 — 개인정보 수집·이용, 출시·펀딩 소식(광고성 정보) 메일 수신 */
+      agreePrivacy: 10, agreeAds: 10,
+    },
+    subject: (r) => `[pet751 알림] ${r.contact} · 관심: ${r.interest || '-'}${r.dogSize ? ' · ' + r.dogSize : ''}${r.senior ? ' · ' + r.senior : ''}`,
   },
   artist: {
     to: 'submissions',
@@ -230,7 +238,12 @@ export default async function handler(req, res) {
     return res.status(400).json({ error: 'terms not agreed' });
   }
 
-  if ((type === 'artist' || (type === 'exhibition' && body.quick === true)) && !isEmail(body.contact)) {
+  /* pet751 알림은 이메일 형식과 필수 동의 두 가지를 서버에서도 확인합니다 */
+  if (type === 'pet_notify' && (body.agreePrivacy !== true || body.agreeAds !== true)) {
+    return res.status(400).json({ error: 'consent required' });
+  }
+
+  if ((type === 'artist' || type === 'pet_notify' || (type === 'exhibition' && body.quick === true)) && !isEmail(body.contact)) {
     return res.status(400).json({ error: 'invalid email' });
   }
 

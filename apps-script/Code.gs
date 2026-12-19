@@ -111,6 +111,14 @@ const TABS = {
       ['청약철회 동의', 90], ['재판매 동의', 90], ['소식 수신', 80], ['메모', 220], ['작품 ID', 90], ['유입', 70], ['이전 페이지', 160],
     ],
   },
+  pet751: {
+    name: 'pet751 알림', status: '상태', list: OTHER, freeze: 3,
+    cols: [
+      ['접수일시', 125], ['상태', 95], ['이메일', 190], ['관심 제품', 240], ['강아지 크기', 80], ['7살 이상', 70],
+      ['고민', 200], ['결제자 나이대', 90], ['희망 가격(2주분)', 120], ['대신 보내기', 90],
+      ['개인정보 동의', 80], ['수신 동의', 80], ['언어', 50], ['메모', 220], ['유입', 70], ['이전 페이지', 160],
+    ],
+  },
   other: {
     name: '기타 신청', status: '상태', list: OTHER, freeze: 3,
     cols: [
@@ -169,7 +177,11 @@ function doPost(e) {
         addRow(ss, 'other', Object.assign({ '접수일시': at, '상태': '신규', '종류': '수장고 알림', '연락처': t(d.contact) }, tail));
         break;
       case 'pet_notify':
-        addRow(ss, 'other', Object.assign({ '접수일시': at, '상태': '신규', '종류': 'pet751 알림', '연락처': t(d.contact), '역할': [t(d.dogSize), t(d.senior)].filter(String).join(' · ') }, tail));
+        addRow(ss, 'pet751', Object.assign({
+          '접수일시': at, '상태': '신규', '이메일': t(d.contact), '관심 제품': t(d.interest), '강아지 크기': t(d.dogSize),
+          '7살 이상': d.senior ? '예' : '', '고민': t(d.concern), '결제자 나이대': t(d.payerAge), '희망 가격(2주분)': t(d.price),
+          '대신 보내기': t(d.gift), '개인정보 동의': yes(d.agreePrivacy), '수신 동의': yes(d.agreeAds), '언어': t(d.lang),
+        }, tail));
         break;
       default:
         return reply({ ok: false, error: 'unknown type' });
@@ -512,6 +524,8 @@ function setup() {
     });
   }
 
+  petSummary(ss);
+
   ss.getSheets().forEach((s) => {
     if (/^(시트1|Sheet1)$/.test(s.getName()) && s.getLastRow() === 0 && ss.getSheets().length > 1) ss.deleteSheet(s);
   });
@@ -535,6 +549,22 @@ function onOpen() {
   SpreadsheetApp.getUi().createMenu('Gallery 751')
     .addItem('메일 상태 지금 확인', 'syncMail')
     .addToUi();
+}
+
+/* ── pet751 집계 — 제품별 알림 신청 수(관심 제품은 여러 개 고를 수 있어 합계가 전체보다 클 수 있습니다) ── */
+const PET_PRODUCTS = ['사골 영양제', '사골 토퍼 스틱', '대형견 사골 토퍼 1L', '사골 큐브', '바르는 치약', '눈가 털 영양제'];
+function petSummary(ss) {
+  const name = 'pet751 집계';
+  const src = "'" + TABS.pet751.name + "'";
+  const sh = ss.getSheetByName(name) || ss.insertSheet(name);
+  sh.clear();
+  const rows = [['항목', '신청 수'], ['전체 신청', '=MAX(COUNTA(' + src + '!C:C)-1,0)']]
+    .concat(PET_PRODUCTS.map((p) => [p, '=COUNTIF(' + src + '!D:D,"*' + p + '*")']))
+    .concat([['7살 이상', '=COUNTIF(' + src + '!F:F,"예")'], ['대신 보내기 — 쓸게요', '=COUNTIF(' + src + '!J:J,"예")']]);
+  sh.getRange(1, 1, rows.length, 2).setValues(rows);
+  sh.getRange(1, 1, 1, 2).setFontWeight('bold').setBackground('#1D3B2E').setFontColor('#ffffff');
+  sh.setColumnWidth(1, 200); sh.setColumnWidth(2, 90);
+  sh.setFrozenRows(1);
 }
 
 /* ── 작은 도구들 ── */
