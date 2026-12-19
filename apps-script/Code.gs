@@ -552,7 +552,7 @@ function onOpen() {
 }
 
 /* ── pet751 집계 — 제품별 알림 신청 수(관심 제품은 여러 개 고를 수 있어 합계가 전체보다 클 수 있습니다) ── */
-const PET_PRODUCTS = ['사골 영양제', '사골 토퍼 스틱', '대형견 사골 토퍼 1L', '사골 큐브', '바르는 치약', '눈가 털 영양제'];
+const PET_PRODUCTS = ['사골 영양제', '사골 토퍼 스틱', '대형견 사골 토퍼 1L', '사골 큐브', '바르는 치약', '눈가 털 영양제', '피부 사골 분말'];
 function petSummary(ss) {
   const name = 'pet751 집계';
   const src = "'" + TABS.pet751.name + "'";
