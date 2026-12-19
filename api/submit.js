@@ -59,7 +59,7 @@ const SPECS = {
   pet_notify: {
     to: 'inquiries',
     required: ['contact'],
-    fields: { contact: 120, dogSize: 20, senior: 20 },
+    fields: { contact: 120, dogSize: 20, senior: 20, lang: 10 },
     subject: (r) => `[pet751 알림] ${r.contact}${r.dogSize ? ' · ' + r.dogSize : ''}${r.senior ? ' · ' + r.senior : ''}`,
   },
   artist: {
