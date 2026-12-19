@@ -578,7 +578,6 @@ footer ul a:hover{color:#fff}
       el.setAttribute(a, en ? el.getAttribute(d) : el.getAttribute('data-ko-'+a));
     }));
     btns.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === l)));
-    try { localStorage.setItem('pet751-lang', l); } catch (e) {}
     try { const u = new URL(location.href); u.searchParams.set('lang', l); history.replaceState(null, '', u); } catch (e) {}
   }
   btns.forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
@@ -586,8 +585,6 @@ footer ul a:hover{color:#fff}
   let start = null;
   try { start = new URL(location.href).searchParams.get('lang'); } catch (e) {}
   if (!start && /^#en$/i.test(location.hash)) start = 'en';
-  if (!start) { try { start = localStorage.getItem('pet751-lang'); } catch (e) {} }
-  if (!start) start = /^ko/i.test(navigator.language || 'ko') ? 'ko' : 'en';
   if (start === 'en') setLang('en');
 
   /* 출시 알림 신청 — gallery751.com 의 /api/submit 으로 보냅니다(type: pet_notify) */
