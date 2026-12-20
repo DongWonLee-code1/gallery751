@@ -89,7 +89,7 @@ header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.92);backdro
       <li><a href="#topper" data-en="The supplement">사골 영양제</a></li>
       <li><a href="#mission" data-en="Giving 1%">은퇴견 기부</a></li>
       <li><a href="#partners" data-en="Partners">파트너</a></li>
-      <li><a href="#about" data-en="About">만든 사람</a></li>
+      <li><a href="#about" data-en="Our Team">만든 사람들</a></li>
     </ul>
     <div class="nav-r">
       <div class="lang" role="group" aria-label="Language">
@@ -508,40 +508,48 @@ header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.92);backdro
 </section>
 
 <style>
-.about{padding:0 0 100px}
-.ab-box{background:var(--mist);border-radius:28px;padding:48px 52px;display:grid;grid-template-columns:.8fr 1.2fr;grid-template-areas:"id story" "cv story";grid-template-rows:auto 1fr;gap:26px 64px}
-.ab-id{grid-area:id}
-.ab-id h2{font-size:clamp(32px,3.4vw,42px);color:var(--pine);margin:12px 0 6px}
-.ab-id .role{color:var(--soft);font-size:14.5px}
-.ab-story{grid-area:story;display:grid;gap:14px;align-content:start;font-size:16px;line-height:1.8}
-.ab-story .btn{justify-self:start;margin-top:6px;height:44px;padding:0 22px;font-size:14px}
-.cv{grid-area:cv;align-self:start;list-style:none;margin:0;padding:20px 0 0;border-top:1px solid var(--line);display:grid;gap:10px;font-size:14px;line-height:1.55}
-.cv li{display:grid;grid-template-columns:40px 1fr;gap:8px}
-.cv .t{font-weight:600;font-size:12.5px;color:var(--accent);padding-top:1px}
-:lang(en) .cv li{grid-template-columns:78px 1fr}
-:lang(en) .cv .t{text-transform:uppercase;letter-spacing:.08em;font-size:11px;padding-top:3px}
-@media (max-width:900px){.ab-box{grid-template-columns:1fr;grid-template-rows:none;grid-template-areas:"id" "story" "cv";gap:22px;padding:40px 32px}}
-@media (max-width:560px){.about{padding:0 0 64px}.ab-box{padding:30px 22px;border-radius:22px}.ab-story{font-size:15.5px}}
+.about{padding:8px 0 110px}
+.tm-grid{display:grid;grid-template-columns:.7fr 1.6fr;gap:40px}
+.tm-title{font-size:clamp(28px,2.6vw,36px);color:var(--pine);line-height:1.25;position:sticky;top:110px;align-self:start}
+.tm-title small{display:block;font:500 15px/1.4 Outfit,var(--font);letter-spacing:.02em;color:var(--accent);margin-top:6px}
+.tm-intro{font-size:clamp(20px,1.9vw,24px);font-weight:500;letter-spacing:-.02em;line-height:1.5;color:var(--ink);margin-bottom:36px}
+.tm-row{display:grid;grid-template-columns:110px 1fr;gap:20px;padding:22px 0 26px;border-top:1px solid var(--line)}
+.tm-row:first-of-type{border-top-color:var(--ink)}
+.tm-area{font-size:14px;color:var(--soft);padding-top:2px}
+.tm-name{font-size:18px;font-weight:600;color:var(--pine);letter-spacing:-.02em}
+.tm-name span:not(.n){font-weight:400;color:var(--soft);font-size:15px}
+.tm-cred{margin-top:6px;font-size:14px;line-height:1.6;color:var(--soft)}
+.tm-text{margin-top:12px;font-size:15.5px;line-height:1.8;max-width:620px}
+@media (max-width:900px){.tm-grid{grid-template-columns:1fr;gap:20px}.tm-title{position:static}}
+@media (max-width:560px){.about{padding:0 0 72px}.tm-row{grid-template-columns:1fr;gap:6px;padding:20px 0 22px}.tm-intro{margin-bottom:24px}}
 </style>
 <section class="about" id="about" aria-labelledby="ab-title">
-  <div class="wrap">
-    <div class="ab-box">
-      <div class="ab-id">
-        <span class="eyebrow" data-en="About">만든 사람</span>
-        <h2 id="ab-title" data-en="Larry">래리</h2>
-        <p class="role" data-en="CEO, Pet751 · CEO, Gallery 751">Pet751 대표 · Gallery 751 대표</p>
+  <div class="wrap tm-grid">
+    <h2 class="tm-title" id="ab-title"><span data-en="Our Team">만든 사람들</span><small data-en="People behind Pet751">Our Team</small></h2>
+    <div>
+      <p class="tm-intro" data-en="Because dogs eat it every day, a dog owner, a pharmacist and a vet decide it together, starting with the ingredients.">강아지가 매일 먹는 것이라서,<br>반려인과 약사, 수의사가 원료부터 함께 정합니다.</p>
+      <div class="tm-row">
+        <p class="tm-area" data-en="Founder">대표</p>
+        <div>
+          <p class="tm-name"><span class="n" data-en="Larry">래리</span> <span data-en="| CEO, Pet751">| Pet751 대표</span></p>
+          <p class="tm-cred">BA (Hons) Automotive and Transport Design, First Class Honours, Coventry University, UK<br><span data-en="Former PM at a New York based food robotics company, expanded to major franchises in Korea and the US">전 미국 뉴욕 기반 식품 로봇 회사 PM · 국내·미국 대형 프랜차이즈 확장</span></p>
+          <p class="tm-text" data-en="I've lived with dogs for as long as I can remember: a Pungsan, then a poodle and a bichon. Larry, my bichon, has tried supplements from Korea, the US and the UK and still itches, often in a cone. Watching him, I started Pet751 to make a food from good ingredients, checked again and again, that you can give every day. That's also why I go by Larry.">기억도 나지 않을 만큼 어릴 때부터 풍산개, 푸들, 비숑과 함께 살았습니다. 한국, 미국, 영국 영양제를 다 먹여 봐도 가려워서 넥카라를 하고 지내는 비숑 래리를 보며, 좋은 원료로 여러 번 검증해 매일 먹일 수 있는 식품을 만들고 싶어 Pet751을 시작했습니다. 래리라는 이름도 그래서 씁니다.</p>
+        </div>
       </div>
-      <div class="ab-story">
-        <p data-en="I've lived with dogs for as long as I can remember: a Pungsan, then a poodle and a bichon. Larry, the bichon I live with now, has tried supplements from Korea, the US and the UK, yet he still itches and spends many days in a cone. Watching him, I started Pet751 to make a food from good ingredients, checked again and again, that you can give every day. That's also why I go by Larry.">기억도 나지 않을 만큼 어릴 때부터 풍산개, 푸들, 비숑과 함께 살았습니다. 지금 같이 사는 비숑 래리는 한국, 미국, 영국 영양제를 다 먹여 봤는데도 여전히 가려워서 넥카라를 한 채 지내는 날이 많습니다. 그런 래리를 보며 좋은 원료로 여러 번 검증해 매일 꾸준히 먹일 수 있는 식품을 만들고 싶어 Pet751을 시작했습니다. 래리라는 이름도 그래서 씁니다.</p>
-        <p data-en="A pharmacist and a veterinarian set the ingredients and amounts with me, and we publish every ingredient by name and amount.">원료와 함량은 약사, 수의사와 함께 정하고, 들어간 원료는 이름과 양까지 공개합니다.</p>
-        <a class="btn btn-line" href="#contact" data-en="Get in touch">협업 문의하기</a>
+      <div class="tm-row">
+        <p class="tm-area" data-en="Formulation">원료 설계</p>
+        <div>
+          <p class="tm-name" data-en="Pharmacist">약사</p>
+          <p class="tm-text" data-en="Chooses the ingredients and sets the amounts in every Pet751 product. Every ingredient is published by name and amount.">Pet751 제품의 원료를 고르고 함량을 맞춥니다. 들어간 원료는 이름과 양까지 공개합니다.</p>
+        </div>
       </div>
-      <ul class="cv">
-        <li><span class="t" data-en="Now">현</span><span data-en="CEO, Pet751">Pet751 대표</span></li>
-        <li><span class="t" data-en="Now">현</span><span data-en="CEO, Gallery 751">Gallery 751 대표</span></li>
-        <li><span class="t" data-en="Before">전</span><span data-en="PM at a New York based food robotics company. Expanded to major franchises in Korea and the US">미국 뉴욕 기반 식품 로봇 회사 PM. 국내·미국 대형 프랜차이즈 확장</span></li>
-        <li><span class="t" data-en="Education">학력</span><span>BA (Hons) Automotive and Transport Design, First Class Honours, Coventry University, UK</span></li>
-      </ul>
+      <div class="tm-row">
+        <p class="tm-area" data-en="Review">성분 검토</p>
+        <div>
+          <p class="tm-name" data-en="Veterinarian">수의사</p>
+          <p class="tm-text" data-en="Checks the pharmacist's formula once more from the point of view of a dog's health.">약사가 맞춘 배합을 강아지 건강 관점에서 한 번 더 확인합니다.</p>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -704,7 +712,7 @@ header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.92);backdro
     </div>
     <div class="person">
       <p class="name" data-en="Larry">래리</p>
-      <p class="role" data-en="CEO, Pet751 · Gallery 751">Pet751 대표 · Gallery 751 대표</p>
+      <p class="role" data-en="CEO, Pet751">Pet751 대표</p>
       <dl>
         <dt data-en="Email">메일</dt><dd><a href="mailto:dongwon@gallery751.com?subject=%5BPet751%5D%20%EB%AC%B8%EC%9D%98" data-en-href="mailto:dongwon@gallery751.com?subject=%5BPet751%5D%20Inquiry">dongwon@gallery751.com</a></dd>
         <dt data-en="Instagram">인스타그램</dt><dd><a href="https://www.instagram.com/pet751__/" target="_blank" rel="noopener">@pet751__</a></dd>
@@ -741,7 +749,7 @@ footer ul a:hover{color:#fff}
       </div>
       <div>
         <h4 data-en="Explore">둘러보기</h4>
-        <ul><li><a href="#approach" data-en="How it's made">만드는 방식</a></li><li><a href="#topper" data-en="The supplement">사골 영양제</a></li><li><a href="#mission" data-en="Giving 1%">은퇴견 기부</a></li><li><a href="#partners" data-en="Partners">파트너</a></li><li><a href="#about" data-en="About">만든 사람</a></li></ul>
+        <ul><li><a href="#approach" data-en="How it's made">만드는 방식</a></li><li><a href="#topper" data-en="The supplement">사골 영양제</a></li><li><a href="#mission" data-en="Giving 1%">은퇴견 기부</a></li><li><a href="#partners" data-en="Partners">파트너</a></li><li><a href="#about" data-en="Our Team">만든 사람들</a></li></ul>
       </div>
       <div>
         <h4 data-en="Contact">문의</h4>
