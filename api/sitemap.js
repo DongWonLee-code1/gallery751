@@ -29,6 +29,8 @@ export default async function handler(req, res) {
       }).filter(Boolean),
       /* 주요 안내 화면과 작품 한 점 페이지 */
       ...['buy', 'artists', 'records', 'how', 'about'].map(p => url(`${SITE}/${p}`)),
+      /* Gallery 751의 강아지 케어 브랜드 pet751 소개 페이지 */
+      url(`${SITE}/pet751`, '2026-12-20'),
       ...works.filter(w => w && w.id && w.title && artists.some(a => a.id === w.artistId && !String(a.id).startsWith('sample')))
         .map(w => url(`${SITE}/work/${encodeURIComponent(w.id)}`, w.listedAt || null)),
       '</urlset>',
