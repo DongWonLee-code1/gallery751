@@ -68,5 +68,17 @@
       "source": "/sitemap.xml",
       "destination": "/api/sitemap"
     }
+  ],
+  "redirects": [
+    {
+      "source": "/artist",
+      "destination": "/artists",
+      "permanent": true
+    },
+    {
+      "source": "/artist/",
+      "destination": "/artists",
+      "permanent": true
+    }
   ]
 }
