@@ -12,7 +12,7 @@ export const esc = (v) => String(v ?? '').replace(/[&<>"']/g, c =>
 export const abs = (u) => /^https?:\/\//.test(u) ? u : SITE + '/' + String(u).replace(/^\/+/, '');
 export const hasPrice = (w) => w.price !== null && w.price !== undefined && w.price !== '';
 /* 해외 작가 — 작가가 정한 외화 가격이 기준, 원화는 참고용 근사치 (입금 당일 환율 적용) */
-const FX_SIGN = { USD: 'US$', GBP: '£', HKD: 'HK$', EUR: '€', CNY: 'CN¥', JPY: '¥', CAD: 'C$', TWD: 'NT$' };
+const FX_SIGN = { USD: 'US$', GBP: '£', HKD: 'HK$', EUR: '€', CNY: 'CN¥', JPY: '¥', CAD: 'C$', TWD: 'NT$', SGD: 'S$' };
 export const won = (w) => w.priceForeign
   ? (FX_SIGN[w.priceForeign.currency] || (w.priceForeign.currency + ' ')) + Number(w.priceForeign.amount).toLocaleString('en-US')
   : hasPrice(w) ? Number(w.price).toLocaleString('ko-KR') + '원' : (w.priceLabel || '가격 준비 중');
