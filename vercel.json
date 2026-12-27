@@ -37,7 +37,7 @@
   ],
   "rewrites": [
     {
-      "source": "/canipharm",
+      "source": "/secondrun",
       "destination": "/pet751"
     },
     {
