@@ -37,6 +37,10 @@
   ],
   "rewrites": [
     {
+      "source": "/canipharm",
+      "destination": "/pet751/index.html"
+    },
+    {
       "source": "/journal",
       "destination": "/api/journal"
     },
