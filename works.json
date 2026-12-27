@@ -2616,5 +2616,83 @@
     "custody": "none",
     "provenance": [],
     "listedAt": "2026-12-17"
+  },
+  {
+    "id": "w-by-01",
+    "no": "G751-0115",
+    "artistId": "belvia-yusgiantoro",
+    "title": "Loading Childhood: Club Penguin",
+    "year": 2026,
+    "medium": "캔버스에 유채, 아크릴, 페인트 마커",
+    "size": "40 × 40 cm (원형)",
+    "price": 540000,
+    "priceForeign": {
+      "currency": "SGD",
+      "amount": 520
+    },
+    "status": "available",
+    "framed": false,
+    "images": [
+      "works/w-by-01/main.jpg"
+    ],
+    "tags": [
+      "회화",
+      "구상"
+    ],
+    "custody": "none",
+    "provenance": [],
+    "listedAt": "2026-12-25"
+  },
+  {
+    "id": "w-by-02",
+    "no": "G751-0116",
+    "artistId": "belvia-yusgiantoro",
+    "title": "Loading Childhood: Tom's Trap-O-Matic",
+    "year": 2026,
+    "medium": "캔버스에 유채, 아크릴, 페인트 마커",
+    "size": "40 × 40 cm (원형)",
+    "price": 540000,
+    "priceForeign": {
+      "currency": "SGD",
+      "amount": 520
+    },
+    "status": "available",
+    "framed": false,
+    "images": [
+      "works/w-by-02/main.jpg"
+    ],
+    "tags": [
+      "회화",
+      "구상"
+    ],
+    "custody": "none",
+    "provenance": [],
+    "listedAt": "2026-12-25"
+  },
+  {
+    "id": "w-by-03",
+    "no": "G751-0117",
+    "artistId": "belvia-yusgiantoro",
+    "title": "Loading Childhood: Polly Party Pickup",
+    "year": 2026,
+    "medium": "캔버스에 유채, 아크릴, 페인트 마커",
+    "size": "40 × 40 cm (원형)",
+    "price": 540000,
+    "priceForeign": {
+      "currency": "SGD",
+      "amount": 520
+    },
+    "status": "available",
+    "framed": false,
+    "images": [
+      "works/w-by-03/main.jpg"
+    ],
+    "tags": [
+      "회화",
+      "구상"
+    ],
+    "custody": "none",
+    "provenance": [],
+    "listedAt": "2026-12-25"
   }
 ]

@@ -2461,7 +2461,7 @@ const SRC = {
 /* 작품 가격 표기 — priceLabel 이 있으면 그 문구를 씁니다 (예: 가격 협의 중) */
 const priceText = (w) => w.priceForeign ? fxText(w.priceForeign) : ((w.price === null || w.price === undefined || w.price === '') && w.priceLabel ? w.priceLabel : won(w.price));
 /* 해외 작가 — 작가가 정한 외화 가격이 기준, 원화는 참고용 근사치 (입금 당일 환율 적용) */
-const FX_SIGN = { USD: 'US$', GBP: '£', HKD: 'HK$', EUR: '€', CNY: 'CN¥', JPY: '¥', CAD: 'C$', TWD: 'NT$' };
+const FX_SIGN = { USD: 'US$', GBP: '£', HKD: 'HK$', EUR: '€', CNY: 'CN¥', JPY: '¥', CAD: 'C$', TWD: 'NT$', SGD: 'S$' };
 const fxText = (f) => (FX_SIGN[f.currency] || (f.currency + ' ')) + Number(f.amount).toLocaleString('en-US');
 const fxNote = (w) => w.priceForeign && Number(w.price) > 0 ? `약 ${won(w.price)} · 입금 당일 환율 적용` : '';
 const won  = (n) => (n === null || n === undefined || n === '') ? '가격 준비 중' : Number(n).toLocaleString('ko-KR') + '원';
