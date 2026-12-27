@@ -37,6 +37,10 @@
   ],
   "rewrites": [
     {
+      "source": "/canipharm",
+      "destination": "/pet751"
+    },
+    {
       "source": "/journal",
       "destination": "/api/journal"
     },
@@ -67,6 +71,18 @@
     {
       "source": "/sitemap.xml",
       "destination": "/api/sitemap"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/artist",
+      "destination": "/artists",
+      "permanent": true
+    },
+    {
+      "source": "/artist/",
+      "destination": "/artists",
+      "permanent": true
     }
   ]
 }
